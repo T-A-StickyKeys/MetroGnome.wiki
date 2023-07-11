@@ -22,6 +22,10 @@ These ideas were conjured in our first brainstorm and landed us on MetroGnome.
 A story about being a small person having to learn and live up to all the great people that have come before.
 Focusing on both Art (the music side of the story) and Technology (trains & giants stuff)
 
+Sub-Theme 1 (More external / plot): Technology, connecting the trains, connecting groups of people, communication
+
+Sub-Theme 2 (more internal / Story): Emotion, balance, expression and understand, relationship connections
+
 ## Story Structure and Style
 
 I recommend a thematic episodic approach to the story. There will be major plot points, but the meat of the story telling will be done in smaller sub-stories that all revolve around the theme. This is very much in keeping with zelda, and rpg's in general, often times the side-quests are the best part. Our protagonist will be silent, go on a pretty standard quest, and along the way meet different characters and challenges that each revolve around the central theme and conflict.
@@ -88,6 +92,10 @@ Need to decide of Antagonist and Problem
 ## Gameplay
 
 Need to nail down dungeon and exploration structure
+
+4 towns 4 setups, 4 items
+Then center temple
+secodn round
 
 
 ## Theme
