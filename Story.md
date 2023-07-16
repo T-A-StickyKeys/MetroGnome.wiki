@@ -100,7 +100,15 @@ secodn round
 
 ## Theme
 
-Flesh out and brainstorm the Thematic Arguments and distribute them over the world and plot.
+### Technology (Physical Connection)
+
+1. Trains
+2. Phones
+3. 
+
+### Emotion (Internal content)
+
+### Music (Emotional/Mental Connection)
 
 ## World
 
